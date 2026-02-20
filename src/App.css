@@ -4,20 +4,53 @@
   box-sizing: border-box;
 }
 
-body {
-  background-color: beige;
-}
-
-.header {
+header {
   width: 100vw;
-  height: 100px;
-  background-color: aqua;
+  height: 10vh;
+  background-color: #13ff6d;
 }
 
-.tab {
-  width: 100px;
-  height: 20px;
-  background-color: blueviolet;
+.menu-container {
+  background-color: aqua;
+  width: 100vw;
+  height: 100vh;
+}
+
+.menu-navigation {
+  display: flex;
+  align-items: center;
+  padding-left: 5px;
+  padding-right: 5px;
+  gap: 10px;
+  width: 100vw;
+  height: 10%;
+  background-color: bisque;
+  overflow: scroll;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.menu-navigation::-webkit-scrollbar {
+  display: none;
+}
+
+.menu-tab {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 18px;
+  min-width: 100px;
+  width: 30vw;
+  height: 60%;
+  max-width: 150px;
+  background-color: azure;
+  font-size: 10px;
+}
+
+.tab-image {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
 }
 
 .card {

@@ -1,11 +1,12 @@
-// import { useState } from "react";
 import "./App.css";
-import { MainContainer } from "./MainContainer";
+import { Header } from "./components/Header";
+import { MenuContainer } from "./Menu/MenuContainer";
 
 function App() {
   return (
     <>
-      <MainContainer />
+      <Header />
+      <MenuContainer />;
     </>
   );
 }
